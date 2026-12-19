@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Música sin barreras</title>
+
+    <link rel="preload" as="style" href="/micrositio-sia/build/assets/app-BFW85MKt.css" /><link rel="modulepreload" as="script" href="/micrositio-sia/build/assets/app-Deb6zvKE.js" /><link rel="stylesheet" href="/micrositio-sia/build/assets/app-BFW85MKt.css" /><script type="module" src="/micrositio-sia/build/assets/app-Deb6zvKE.js"></script></head>
+
+<body>
+
+    <header class="absolute inset-x-0 bg-transparent top-0 z-30 font-satoshi">
+    <nav class="mx-auto flex w-full max-w-[1600px] items-center justify-between px-4 py-2 sm:px-6 lg:px-8"
+        aria-label="Navegación principal">
+
+        <!-- Logo -->
+        <a href="/micrositio-sia/#inicio"
+            class="relative z-20 inline-flex items-center"
+            aria-label="Música sin barreras - Ir al inicio">
+            <img
+                src="/micrositio-sia/images/musica-sin-barreras-logo.png"
+                alt="Música sin barreras"
+                class="h-14 w-auto lg:h-20">
+        </a>
+
+        <!-- Botón hamburguesa -->
+        <button
+            type="button"
+            id="menu-toggle"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="menu-movil"
+            class="relative z-50 flex size-11 cursor-pointer flex-col items-center justify-center gap-1.5 rounded-md transition-colors hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6040BE] lg:hidden">
+            <span class="h-1 w-8 rounded-full bg-white transition-transform duration-300"></span>
+            <span class="h-1 w-8 rounded-full bg-white transition-opacity duration-300"></span>
+            <span class="h-1 w-8 rounded-full bg-white transition-transform duration-300"></span>
+        </button>
+
+        <!-- Overlay móvil -->
+        <button
+            type="button"
+            id="menu-overlay"
+            aria-label="Cerrar menú"
+            class="fixed inset-0 z-30 hidden cursor-pointer bg-black/40 lg:hidden"></button>
+
+        <!-- Sidebar móvil -->
+        <div
+            id="menu-movil"
+            inert
+            class="fixed inset-y-0 right-0 z-40 w-72 max-w-[85vw] translate-x-full overflow-y-auto bg-[#F6F4EB] px-6 pt-24 pb-8 shadow-xl transition-transform duration-300 lg:hidden">
+            <ul class="flex flex-col gap-2 text-sm font-semibold text-[#24271F]">
+
+                <li>
+                    <a href="#inicio"
+                        class="block rounded-lg px-4 py-3 transition-colors hover:bg-[#6040BE]/10 focus-visible:outline-2 focus-visible:outline-[#6040BE]">
+                        INICIO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#sobre-proyecto"
+                        class="block rounded-lg px-4 py-3 transition-colors hover:bg-[#6040BE]/10 focus-visible:outline-2 focus-visible:outline-[#6040BE]">
+                        SOBRE EL PROYECTO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#creaciones"
+                        class="block rounded-lg px-4 py-3 transition-colors hover:bg-[#6040BE]/10 focus-visible:outline-2 focus-visible:outline-[#6040BE]">
+                        CREACIONES
+                    </a>
+                </li>
+
+                <li class="mt-4">
+                    <a href="#contacto"
+                        class="flex min-h-11 items-center justify-center rounded-full bg-[#24271F] px-6 text-white transition-colors hover:bg-[#6040BE] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6040BE]">
+                        CONTÁCTO
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- Navegación escritorio -->
+        <div class="hidden flex-1 items-center justify-center lg:flex">
+
+            <ul class="flex items-center gap-14 text-sm font-semibold text-white">
+
+                <li>
+                    <a href="#inicio" class="nav-link">
+                        INICIO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#sobre-proyecto" class="nav-link">
+                        SOBRE EL PROYECTO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#creaciones" class="nav-link">
+                        CREACIONES
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <a
+            href="#contacto"
+            class="hidden border border-white px-6 py-3 text-sm font-semibold text-white transition-colors duration-400 hover:bg-white hover:text-[#24271F] lg:inline-flex">
+            INGRESAR
+        </a>
+
+    </nav>
+</header>
+    <main>
+        
+    <section
+    id="inicio"
+    class="relative flex min-h-screen items-center justify-center bg-cover bg-center bg-no-repeat px-4 font-satoshi text-white"
+    style="background-image: url('/micrositio-sia/images/fondo-hero.jpg');">
+
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <div class="relative z-10 flex flex-col items-center justify-center gap-5 text-center">
+
+        <h1 class="font-clash text-4xl font-bold leading-tight sm:text-5xl lg:text-[64px]">
+            MÚSICA SIN BARRERAS
+        </h1>
+
+        <p class="text-xl italic sm:text-2xl lg:text-[32px]">
+            Music without Bars
+        </p>
+
+        <a
+            href="#sobre-proyecto"
+            class="inline-flex min-h-11 items-center justify-center bg-white px-6 py-3 text-sm font-semibold text-[#24271F] transition-colors duration-200 hover:bg-[#DDF0A0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+            VER PROYECTO
+            <span class="ml-2" aria-hidden="true">↓</span>
+        </a>
+
+    </div>
+
+</section>    <section
+    id="sobre-proyecto"
+    class="bg-[#F9F7FA] px-4 py-20 font-satoshi text-[#24271F] sm:px-6 lg:px-8 lg:py-28">
+    <div class="mx-auto w-full max-w-[1600px]">
+
+        <!-- Introducción -->
+        <div class="mx-auto max-w-4xl text-center">
+
+            <h2 class="mt-4 font-clash text-4xl font-bold sm:text-5xl">
+                SOBRE EL PROYECTO
+            </h2>
+
+            <p class="mt-8 text-base leading-8 text-[#454840] sm:text-lg">
+                <strong class="font-semibold text-[#24271F]">
+                    Música sin Barreras
+                </strong>
+                es un proyecto de música comunitaria dirigido a personas
+                privadas de la libertad (PPL) en la cárcel La Vega de
+                Sincelejo. Su propósito es contribuir al bienestar emocional
+                y social de los participantes mediante espacios de diálogo,
+                expresión y creación musical.
+            </p>
+
+            <p class="mt-5 text-base leading-8 text-[#454840] sm:text-lg">
+                A través de la música, el proyecto busca generar oportunidades
+                de encuentro y participación, reconociendo la expresión artística
+                como una forma de compartir experiencias, explorar emociones
+                y fortalecer los vínculos humanos. En este espacio, escuchar,
+                crear y expresarse se convierten en herramientas para construir
+                experiencias colectivas.
+            </p>
+
+            <!-- Traducción al inglés -->
+            <div class="mx-auto mt-8 max-w-3xl border-l-4 border-[#6040BE] pl-5 text-left">
+
+                <p class="text-sm italic leading-7 text-[#60635B] sm:text-base">
+                    <strong>Music without Bars</strong> is a community music
+                    project for people deprived of their liberty at La Vega
+                    prison in Sincelejo. It seeks to contribute to participants'
+                    emotional and social well-being through opportunities for
+                    dialogue, expression, and musical creation.
+                </p>
+
+                <p class="mt-4 text-sm italic leading-7 text-[#60635B] sm:text-base">
+                    Through music, the project aims to create opportunities
+                    for connection and participation, recognizing artistic
+                    expression as a way to share experiences, explore emotions,
+                    and strengthen human bonds.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Tres fotografías -->
+        <div class="mt-16 grid grid-cols-1 gap-5 md:grid-cols-3 lg:gap-7">
+
+            <!-- Diálogo -->
+            <article class="group relative isolate aspect-4/5 overflow-hidden rounded-xl sm:aspect-4/3 md:aspect-3/4">
+
+                <img
+                    src="/micrositio-sia/images/dialogo.jpg"
+                    alt="Participantes compartiendo experiencias durante una actividad de diálogo"
+                    class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy">
+
+                <div
+                    class="absolute inset-0 bg-linear-to-t from-black/85 via-black/40 to-transparent transition-opacity duration-500 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100"></div>
+
+                <div
+                    class="absolute inset-x-0 bottom-0 z-10 p-6 text-white transition-all duration-500 md:translate-y-4 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-within:translate-y-0 md:group-focus-within:opacity-100 lg:p-8">
+
+                    <h3 class="mt-2 font-clash text-3xl font-semibold">
+                        Diálogo
+                    </h3>
+
+                    <p class="mt-3 max-w-sm text-sm leading-6 text-white/90">
+                        Escucha de las experiencias vitales de los participantes.
+                    </p>
+                </div>
+
+            </article>
+
+            <!-- Expresión -->
+            <article class="group relative isolate aspect-4/5 overflow-hidden rounded-xl sm:aspect-4/3 md:aspect-3/4">
+
+                <img
+                    src="/micrositio-sia/images/expresion.jpg"
+                    alt="Participantes realizando actividades de expresión sonoro-corporal"
+                    class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy">
+
+                <div
+                    class="absolute inset-0 bg-linear-to-t from-black/85 via-black/40 to-transparent transition-opacity duration-500 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100"></div>
+
+                <div
+                    class="absolute inset-x-0 bottom-0 z-10 p-6 text-white transition-all duration-500 md:translate-y-4 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-within:translate-y-0 md:group-focus-within:opacity-100 lg:p-8">
+
+                    <h3 class="mt-2 font-clash text-3xl font-semibold">
+                        Expresión
+                    </h3>
+
+                    <p class="mt-3 max-w-sm text-sm leading-6 text-white/90">
+                        Exploración sonoro-corporal respecto a lo dialogado.
+                    </p>
+                </div>
+
+            </article>
+
+            <!-- Creación -->
+            <article class="group relative isolate aspect-4/5 overflow-hidden rounded-xl sm:aspect-4/3 md:aspect-3/4">
+
+                <img
+                    src="/micrositio-sia/images/creacion.jpg"
+                    alt="Participantes desarrollando una actividad colectiva de creación"
+                    class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy">
+
+                <div
+                    class="absolute inset-0 bg-linear-to-t from-black/85 via-black/40 to-transparent transition-opacity duration-500 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100"></div>
+
+                <div
+                    class="absolute inset-x-0 bottom-0 z-10 p-6 text-white transition-all duration-500 md:translate-y-4 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-within:translate-y-0 md:group-focus-within:opacity-100 lg:p-8">
+
+                    <h3 class="mt-2 font-clash text-3xl font-semibold">
+                        Creación
+                    </h3>
+
+                    <p class="mt-3 max-w-sm text-sm leading-6 text-white/90">
+                        Generación de canciones con base en lo conversado y explorado.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- Equipo del proyecto -->
+        <div class="mt-24 grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
+
+            <div class="overflow-hidden rounded-xl">
+                <img
+                    src="/micrositio-sia/images/equipo-proyecto.jpg"
+                    alt="Equipo de docentes y estudiantes que participa en Música sin Barreras"
+                    class="aspect-4/3 w-full object-cover"
+                    loading="lazy">
+            </div>
+
+            <div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-[#6040BE]">
+                    El equipo
+                </span>
+
+                <h3 class="mt-4 font-clash text-3xl font-semibold sm:text-4xl">
+                    Personas que hacen posible el proyecto
+                </h3>
+
+                <p class="mt-6 text-base leading-8 text-[#454840]">
+                    Un equipo conformado por docentes y estudiantes de
+                    Trabajo Social de la Corporación Universitaria del Caribe
+                    CECAR, apoyado por dos profesionales en música, desarrolla
+                    este proceso con la financiación de la Fundación Agrigento
+                    y CECAR.
+                </p>
+
+                <p class="mt-5 border-l-4 border-[#6040BE] pl-5 text-sm italic leading-7 text-[#60635B] sm:text-base">
+                    A team composed of lecturers and students in Social Work
+                    at the University of the Caribbean (CECAR), supported
+                    by two professional musicians, undertook this process
+                    with financial support from the Agrigento Foundation and CECAR.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Voces sin Barreras -->
+        <div class="mt-24 grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
+
+            <div class="order-2 lg:order-1">
+                <span class="text-xs font-semibold uppercase tracking-widest text-[#6040BE]">
+                    Voces sin Barreras
+                </span>
+
+                <h3 class="mt-4 font-clash text-3xl font-semibold sm:text-4xl">
+                    De las experiencias a la música
+                </h3>
+
+                <p class="mt-6 text-base leading-8 text-[#454840]">
+                    Los participantes del proyecto se denominaron a sí mismos
+                    "Voces Sin Barreras". Se realizaron cuatro creaciones
+                    por parte de los participantes y posteriormente fueron
+                    grabadas con un estudio portátil dentro de la prisión.
+                </p>
+
+                <p class="mt-5 border-l-4 border-[#6040BE] pl-5 text-sm italic leading-7 text-[#60635B] sm:text-base">
+                    The participants in the project called themselves
+                    "Voices Without Bars". Four compositions were created
+                    by the participants and these were later recorded in
+                    a mobile studio within the prison.
+                </p>
+            </div>
+
+            <div class="order-1 overflow-hidden rounded-xl lg:order-2">
+                <img
+                    src="/micrositio-sia/images/voces-sin-barreras.jpg"
+                    alt="Fotografía grupal de los participantes del proyecto Voces sin Barreras"
+                    class="aspect-4/3 w-full object-cover"
+                    loading="lazy">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+    </main>
+
+    <footer class="bg-[#24271F] font-satoshi text-white">
+
+    <div class="mx-auto w-full max-w-[1600px] px-4 pt-16 pb-6 sm:px-6 lg:px-8">
+
+        <!-- Contenido principal -->
+        <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-3 lg:gap-16">
+
+            <!-- Identidad del proyecto -->
+            <div class="max-w-sm">
+
+                <h2 class="font-clash text-2xl font-semibold tracking-tight">
+                    MÚSICA SIN BARRERAS
+                </h2>
+
+                <!-- Detalle decorativo -->
+                <div class="mt-4 flex items-center gap-1.5" aria-hidden="true">
+                    <span class="h-1 w-10 rounded-full bg-[#6040BE]"></span>
+                    <span class="h-1 w-4 rounded-full bg-[#DDF0A0]"></span>
+                </div>
+
+                <p class="mt-6 text-sm leading-7 text-[#D2D6C8]">
+                    Un proyecto de música comunitaria que promueve
+                    espacios de diálogo, expresión y creación
+                    para contribuir al bienestar emocional y social.
+                </p>
+
+            </div>
+
+            <!-- Navegación -->
+            <nav aria-label="Navegación del pie de página">
+
+                <h3 class="text-sm font-bold uppercase tracking-wide">
+                    Explora
+                </h3>
+
+                <ul class="mt-6 space-y-3 text-sm text-[#D2D6C8]">
+
+                    <li>
+                        <a
+                            href="#inicio"
+                            class="transition-colors duration-200 hover:text-[#DDF0A0] focus-visible:text-[#DDF0A0]">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#sobre-proyecto"
+                            class="transition-colors duration-200 hover:text-[#DDF0A0] focus-visible:text-[#DDF0A0]">
+                            Sobre el proyecto
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#creaciones"
+                            class="transition-colors duration-200 hover:text-[#DDF0A0] focus-visible:text-[#DDF0A0]">
+                            Creaciones
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- Financiadores -->
+            <div>
+
+                <h3 class="text-sm font-bold uppercase tracking-wide">
+                    Financiadores
+                </h3>
+
+                <div class="mt-6 flex flex-wrap items-center gap-4">
+
+                    <!-- CECAR -->
+                    <a
+                        href="https://cecar.edu.co/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Visitar el sitio web de CECAR"
+                        class="flex h-24 w-40 items-center justify-center rounded-xl bg-white p-4 transition-transform duration-300 hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DDF0A0]">
+
+                        <img
+                            src="/micrositio-sia/images/logo-cecar.png"
+                            alt="Logo de CECAR"
+                            class="max-h-full max-w-full object-contain"
+                            loading="lazy">
+                    </a>
+
+                    <!-- Fundación Agrigento -->
+                    <div
+                        class="flex h-24 w-40 items-center justify-center rounded-xl bg-white p-4">
+
+                        <a href="https://agrigentomusic.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar el sitio web de Agrigento">
+                            <img
+                                src=" /micrositio-sia/images/agrigento-logo.webp"
+                                alt="Logo de Fundación Agrigento"
+                                class="max-h-full max-w-full object-contain"
+                                loading="lazy">
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Separador -->
+        <div class="mt-14 border-t border-white/15"></div>
+
+        <!-- Créditos -->
+        <div class="flex flex-col justify-between gap-4 py-6 text-xs text-[#D2D6C8] sm:flex-row sm:items-center">
+
+            <p>
+                © 2026 Música sin Barreras.
+            </p>
+
+            <p>
+                Diseñado y desarrollado por
+                <a
+                    href="https://luis-baldovino.github.io/mi-portafolio/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-medium text-white underline decoration-[#6040BE] underline-offset-4 transition-colors duration-200 hover:text-[#DDF0A0]">
+                    Luis Baldovino
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+</body>
+
+</html>
